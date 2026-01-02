@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  web-polsri:
+    build: .
+    container_name: polsri-container
+    ports:
+      - "80:80"
+    restart: always
